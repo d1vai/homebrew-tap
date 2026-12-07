@@ -1,26 +1,26 @@
 class D1v < Formula
   desc "Command-line interface for d1v.ai"
   homepage "https://www.d1v.ai"
-  version "0.1.46"
+  version "0.1.47"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/d1vai/d1v-cli/releases/download/v0.1.46/d1v-aarch64-apple-darwin.tar.gz"
-      sha256 "8d8abc14f126788bc64f4b3fd3e0de78d9c8b94126f57b78ad7ebfb6f86cacd7"
+      url "https://github.com/d1vai/d1v-cli/releases/download/v0.1.47/d1v-aarch64-apple-darwin.tar.gz"
+      sha256 "3a07ce128d4959f4acb3d5e4b76cad3070f9eb5b78c9a4cb4c1aea06154a5def"
     else
-      url "https://github.com/d1vai/d1v-cli/releases/download/v0.1.46/d1v-x86_64-apple-darwin.tar.gz"
-      sha256 "8d19bad8ce9e9f6f43abc037d1fb59537e423eac69e84c3b56d795b5bd61e4a3"
+      url "https://github.com/d1vai/d1v-cli/releases/download/v0.1.47/d1v-x86_64-apple-darwin.tar.gz"
+      sha256 "199949a23da3383a35a62ae06de443bf6fe5aa972a93fa26c29b2c4f1d376cc2"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/d1vai/d1v-cli/releases/download/v0.1.46/d1v-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "fb94e760b27924baf12c1a851cde3258c35ac4b10e3b9f2bf0f6ed538259a2d6"
+      url "https://github.com/d1vai/d1v-cli/releases/download/v0.1.47/d1v-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f32bc42a356a1597d5c35994e8c839c139dc8b47ecf994c57f471fe2e9ed9752"
     else
-      url "https://github.com/d1vai/d1v-cli/releases/download/v0.1.46/d1v-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2cc6cde168fd552677789da3040691dddc27207a46bdf910db5391574fa8732e"
+      url "https://github.com/d1vai/d1v-cli/releases/download/v0.1.47/d1v-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "98b03f3f55ead8d17f61a3cf8dc6e5a1f46fadf47aab8b1e894b67c936c37758"
     end
   end
 
