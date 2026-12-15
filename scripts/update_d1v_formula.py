@@ -12,8 +12,8 @@ FORMULA_PATH = Path(__file__).resolve().parent.parent / "Formula" / "d1v.rb"
 TARGETS = {
     "macos_arm": "d1v-aarch64-apple-darwin.tar.gz",
     "macos_intel": "d1v-x86_64-apple-darwin.tar.gz",
-    "linux_arm": "d1v-aarch64-unknown-linux-gnu.tar.gz",
-    "linux_intel": "d1v-x86_64-unknown-linux-gnu.tar.gz",
+    "linux_arm": "d1v-aarch64-unknown-linux-musl.tar.gz",
+    "linux_intel": "d1v-x86_64-unknown-linux-musl.tar.gz",
 }
 
 
